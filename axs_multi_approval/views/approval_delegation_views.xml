@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_approval_delegation_list" model="ir.ui.view">
+        <field name="name">axs.approval.delegation.list</field>
+        <field name="model">axs.approval.delegation</field>
+        <field name="arch" type="xml">
+            <tree string="Delegations" editable="bottom">
+                <field name="user_id" widget="many2one_avatar_user" options="{'no_create': True}"/>
+                <field name="delegate_id" widget="many2one_avatar_user" options="{'no_create': True}"/>
+                <field name="date_from"/>
+                <field name="date_to"/>
+                <field name="type_ids" widget="many2many_tags" options="{'no_create': True}"/>
+                <field name="note"/>
+            </tree>
+        </field>
+    </record>
+
+    <record id="view_approval_delegation_search" model="ir.ui.view">
+        <field name="name">axs.approval.delegation.search</field>
+        <field name="model">axs.approval.delegation</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="user_id"/>
+                <field name="delegate_id"/>
+                <filter name="mine" string="My Delegations" domain="[('user_id', '=', uid)]"/>
+                <filter name="current" string="Current" domain="[('date_from', '&lt;=', context_today().strftime('%Y-%m-%d')), ('date_to', '&gt;=', context_today().strftime('%Y-%m-%d'))]"/>
+            </search>
+        </field>
+    </record>
+
+    <record id="action_approval_delegation" model="ir.actions.act_window">
+        <field name="name">Delegations</field>
+        <field name="res_model">axs.approval.delegation</field>
+        <field name="view_mode">tree</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">No delegation</p>
+            <p>Going on leave? Delegate your approvals to a colleague for a period.</p>
+        </field>
+    </record>
+</odoo>
