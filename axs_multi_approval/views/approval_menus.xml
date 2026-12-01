@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <menuitem id="menu_approval_root" name="Approvals" sequence="45"
+              web_icon="axs_multi_approval,static/description/icon.png"
+              groups="axs_multi_approval.group_approval_user"/>
+    <menuitem id="menu_approval_dashboard" name="Dashboard" parent="menu_approval_root"
+              action="action_approval_dashboard" sequence="1"/>
+    <menuitem id="menu_approval_requests" name="Requests" parent="menu_approval_root" sequence="10"/>
+    <menuitem id="menu_approval_review" name="To Review" parent="menu_approval_requests"
+              action="action_approval_request_review" sequence="1"/>
+    <menuitem id="menu_approval_mine" name="My Requests" parent="menu_approval_requests"
+              action="action_approval_request_mine" sequence="2"/>
+    <menuitem id="menu_approval_all" name="All Requests" parent="menu_approval_requests"
+              action="action_approval_request_all" sequence="3"
+              groups="axs_multi_approval.group_approval_manager"/>
+    <menuitem id="menu_approval_delegation" name="Delegations" parent="menu_approval_requests"
+              action="action_approval_delegation" sequence="10"/>
+    <menuitem id="menu_approval_config" name="Configuration" parent="menu_approval_root" sequence="90"
+              groups="axs_multi_approval.group_approval_manager"/>
+    <menuitem id="menu_approval_type" name="Approval Types" parent="menu_approval_config"
+              action="action_approval_type" sequence="1"/>
+    <menuitem id="menu_approval_template" name="New from Template" parent="menu_approval_config"
+              action="action_approval_template_wizard" sequence="2"/>
+</odoo>
