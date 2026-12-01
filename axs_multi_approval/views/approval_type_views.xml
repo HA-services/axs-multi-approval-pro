@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_approval_type_form" model="ir.ui.view">
+        <field name="name">axs.approval.type.form</field>
+        <field name="model">axs.approval.type</field>
+        <field name="arch" type="xml">
+            <form string="Approval Type">
+                <sheet>
+                    <widget name="web_ribbon" title="Archived" bg_color="bg-danger" attrs="{'invisible': [('active', '!=', False)]}"/>
+                    <field name="active" invisible="1"/>
+                    <div class="oe_title">
+                        <label for="name"/>
+                        <h1><field name="name" placeholder="e.g. Purchase orders above 5,000"/></h1>
+                    </div>
+                    <group>
+                        <group>
+                            <field name="target" widget="radio"/>
+                            <field name="company_id" groups="base.group_multi_company"/>
+                            <field name="sequence"/>
+                        </group>
+                        <group attrs="{'invisible': [('target', '!=', 'document')]}">
+                            <field name="model_id" options="{'no_create': True}" attrs="{'required': [('target', '=', 'document')]}"/>
+                            <field name="model_name" invisible="1"/>
+                            <field name="amount_field_id" options="{'no_create': True}" attrs="{'invisible': [('model_id', '=', False)]}"/>
+                            <field name="lock_actions" attrs="{'invisible': [('model_id', '=', False)]}"/>
+                            <field name="allowed_methods"
+                                   placeholder="e.g. action_rfq_send,print_quotation" attrs="{'invisible': ['|', ('model_id', '=', False), ('lock_actions', '=', False)]}"/>
+                            <field name="quick_request" attrs="{'invisible': [('model_id', '=', False)]}"/>
+                        </group>
+                    </group>
+                    <group attrs="{'invisible': ['|', ('target', '!=', 'document'), ('model_id', '=', False)]}">
+                        <field name="domain" widget="domain" options="{'model': 'model_name'}"/>
+                    </group>
+                    <field name="description" placeholder="Explain when this approval is needed (shown to requesters)."/>
+                    <notebook>
+                        <page string="Approval Levels" name="levels">
+                            <field name="level_ids">
+                                <tree editable="bottom">
+                                    <field name="sequence" string="Order"/>
+                                    <field name="name"/>
+                                    <field name="approver_kind"/>
+                                    <field name="user_ids" widget="many2many_tags" attrs="{'invisible': [('approver_kind', '!=', 'users')]}"/>
+                                    <field name="group_id" options="{'no_create': True}" attrs="{'invisible': [('approver_kind', '!=', 'group')]}"/>
+                                    <field name="record_field_id" options="{'no_create': True}" attrs="{'invisible': [('approver_kind', '!=', 'record_user')]}"/>
+                                    <field name="rule"/>
+                                    <field name="min_count" attrs="{'invisible': [('rule', '!=', 'min')]}"/>
+                                    <field name="min_amount"/>
+                                </tree>
+                            </field>
+                            <p class="text-muted">
+                                Levels are asked in order. Levels with the same order are asked together. A level with an
+                                amount applies only from that amount.
+                            </p>
+                        </page>
+                        <page string="Request Fields" name="fields" attrs="{'invisible': [('target', '!=', 'request')]}">
+                            <group>
+                                <group>
+                                    <field name="amount_mode"/>
+                                    <field name="date_mode"/>
+                                    <field name="period_mode"/>
+                                    <field name="quantity_mode"/>
+                                </group>
+                                <group>
+                                    <field name="partner_mode"/>
+                                    <field name="reference_mode"/>
+                                    <field name="attachment_mode"/>
+                                </group>
+                            </group>
+                        </page>
+                        <page string="Locks and Actions" name="locks" attrs="{'invisible': [('target', '!=', 'document')]}">
+                            <group>
+                                <group string="Locked Fields">
+                                    <field name="constraint_field_ids" widget="many2many_tags" options="{'no_create': True}"/>
+                                    <field name="readonly_field_ids" widget="many2many_tags" options="{'no_create': True}"/>
+                                </group>
+                                <group string="On Approval">
+                                    <field name="approved_method" placeholder="e.g. button_confirm"/>
+                                    <field name="approved_action_id" options="{'no_create': True}"/>
+                                </group>
+                                <group string="On Refusal">
+                                    <field name="refused_method" placeholder="e.g. button_cancel"/>
+                                    <field name="refused_action_id" options="{'no_create': True}"/>
+                                </group>
+                            </group>
+                        </page>
+                        <page string="Rules and Notifications" name="rules">
+                            <group>
+                                <group string="Approvers">
+                                    <field name="requester_can_approve"/>
+                                    <field name="fallback_user_id" options="{'no_create': True}"/>
+                                    <field name="refuse_reason_required"/>
+                                </group>
+                                <group string="Notifications">
+                                    <field name="notify_mail"/>
+                                    <field name="notify_activity"/>
+                                    <field name="reminder_days"/>
+                                </group>
+                            </group>
+                        </page>
+                    </notebook>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="view_approval_type_list" model="ir.ui.view">
+        <field name="name">axs.approval.type.list</field>
+        <field name="model">axs.approval.type</field>
+        <field name="arch" type="xml">
+            <tree string="Approval Types">
+                <field name="sequence" widget="handle"/>
+                <field name="name"/>
+                <field name="target"/>
+                <field name="model_id"/>
+                <field name="company_id" groups="base.group_multi_company"/>
+                <field name="pending_count" string="Pending"/>
+                <field name="active" invisible="1"/>
+            </tree>
+        </field>
+    </record>
+
+    <record id="view_approval_type_search" model="ir.ui.view">
+        <field name="name">axs.approval.type.search</field>
+        <field name="model">axs.approval.type</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="name"/>
+                <field name="model_id"/>
+                <filter name="documents" string="Documents" domain="[('target', '=', 'document')]"/>
+                <filter name="requests" string="Stand-alone Requests" domain="[('target', '=', 'request')]"/>
+                <separator/>
+                <filter name="archived" string="Archived" domain="[('active', '=', False)]"/>
+            </search>
+        </field>
+    </record>
+
+    <record id="view_approval_type_kanban" model="ir.ui.view">
+        <field name="name">axs.approval.type.kanban</field>
+        <field name="model">axs.approval.type</field>
+        <field name="arch" type="xml">
+            <kanban create="false" class="o_axs_approval_dashboard">
+                <field name="name"/>
+                <field name="description"/>
+                <field name="target"/>
+                <field name="model_id"/>
+                <field name="to_review_count"/>
+                <field name="my_pending_count"/>
+                <field name="pending_count"/>
+                <field name="approved_count"/>
+                <templates>
+                    <t t-name="kanban-box">
+                        <div class="oe_kanban_global_click">
+                        <div class="o_axs_approval_card d-flex flex-column h-100">
+                            <div class="d-flex align-items-start justify-content-between">
+                                <div>
+                                    <div class="fw-bold fs-5"><t t-out="record.name.value"/></div>
+                                    <div class="text-muted small" t-if="record.target.raw_value == 'document'">
+                                        <i class="fa fa-file-text-o me-1" title="Documents"/><t t-out="record.model_id.value"/>
+                                    </div>
+                                    <div class="text-muted small" t-else="">
+                                        <i class="fa fa-pencil-square-o me-1" title="Requests"/>Stand-alone requests
+                                    </div>
+                                </div>
+                                <span t-if="record.to_review_count.raw_value" class="badge rounded-pill text-bg-warning">
+                                    <t t-out="record.to_review_count.value"/> to review
+                                </span>
+                            </div>
+                            <div class="text-muted small mt-2 o_axs_approval_card_text" t-if="record.description.raw_value">
+                                <t t-out="record.description.value"/>
+                            </div>
+                            <div class="d-flex flex-wrap gap-2 mt-3">
+                                <button name="action_new_request" type="object" class="btn btn-primary btn-sm"
+                                        t-if="record.target.raw_value == 'request'">New Request</button>
+                                <button name="action_open_documents" type="object" class="btn btn-primary btn-sm"
+                                        t-if="record.target.raw_value == 'document'">Documents</button>
+                                <button name="action_to_review" type="object" class="btn btn-secondary btn-sm">
+                                    To Review <span class="badge text-bg-light ms-1"><t t-out="record.to_review_count.value"/></span>
+                                </button>
+                                <button name="action_my_requests" type="object" class="btn btn-secondary btn-sm">
+                                    My Requests <span class="badge text-bg-light ms-1"><t t-out="record.my_pending_count.value"/></span>
+                                </button>
+                            </div>
+                            <div class="d-flex gap-3 mt-3 small text-muted" groups="axs_multi_approval.group_approval_manager">
+                                <a name="action_all_requests" type="object" role="button">
+                                    <t t-out="record.pending_count.value"/> pending, <t t-out="record.approved_count.value"/> approved
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    </t>
+                </templates>
+            </kanban>
+        </field>
+    </record>
+
+    <record id="action_approval_dashboard" model="ir.actions.act_window">
+        <field name="name">Approvals</field>
+        <field name="res_model">axs.approval.type</field>
+        <field name="view_mode">kanban,tree,form</field>
+        <field name="view_id" ref="view_approval_type_kanban"/>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">No approval type yet</p>
+            <p>An administrator creates approval types in Approvals > Configuration, or from a template.</p>
+        </field>
+    </record>
+
+    <record id="action_approval_type" model="ir.actions.act_window">
+        <field name="name">Approval Types</field>
+        <field name="res_model">axs.approval.type</field>
+        <field name="view_mode">tree,form</field>
+        <field name="view_id" ref="view_approval_type_list"/>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">Create your first approval type</p>
+            <p>Choose a document model such as purchase orders, or stand-alone requests, then add the levels and approvers.
+                You can also start from a template.</p>
+        </field>
+    </record>
+</odoo>
