@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_approval_refuse_wizard" model="ir.ui.view">
+        <field name="name">axs.approval.refuse.wizard.form</field>
+        <field name="model">axs.approval.refuse.wizard</field>
+        <field name="arch" type="xml">
+            <form string="Refuse">
+                <field name="request_id" invisible="1"/>
+                <field name="decision" invisible="1"/>
+                <field name="reason_required" invisible="1"/>
+                <p>The requester is told about the refusal and its reason.</p>
+                <field name="reason" required="reason_required" placeholder="Why is this request refused?"/>
+                <footer>
+                    <button name="action_confirm" type="object" string="Refuse" class="btn-primary"/>
+                    <button special="cancel" string="Cancel"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+
+    <record id="view_approval_approve_wizard" model="ir.ui.view">
+        <field name="name">axs.approval.approve.wizard.form</field>
+        <field name="model">axs.approval.refuse.wizard</field>
+        <field name="priority">20</field>
+        <field name="arch" type="xml">
+            <form string="Approve">
+                <field name="request_id" invisible="1"/>
+                <field name="decision" invisible="1"/>
+                <field name="reason" placeholder="Comment for the requester (optional)"/>
+                <footer>
+                    <button name="action_confirm" type="object" string="Approve" class="btn-primary"/>
+                    <button special="cancel" string="Cancel"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+
+    <record id="view_approval_template_wizard" model="ir.ui.view">
+        <field name="name">axs.approval.template.wizard.form</field>
+        <field name="model">axs.approval.template.wizard</field>
+        <field name="arch" type="xml">
+            <form string="New Approval Type from a Template">
+                <p class="text-muted">
+                    Templates are listed for the apps installed in this database. Everything can be changed afterwards
+                    on the approval type.
+                </p>
+                <group>
+                    <group>
+                        <field name="preset"/>
+                        <field name="name"/>
+                        <field name="has_amount" invisible="1"/>
+                        <field name="min_amount" invisible="not has_amount"/>
+                        <field name="lock_fields"/>
+                    </group>
+                    <group>
+                        <field name="approver_kind" widget="radio"/>
+                        <field name="user_ids" widget="many2many_tags" invisible="approver_kind != 'users'"
+                               options="{'no_create': True}"/>
+                        <field name="second_level"/>
+                        <field name="second_user_ids" widget="many2many_tags" invisible="not second_level"
+                               options="{'no_create': True}"/>
+                        <field name="second_min_amount" invisible="not second_level or not has_amount"/>
+                    </group>
+                </group>
+                <footer>
+                    <button name="action_create" type="object" string="Create Approval Type" class="btn-primary"/>
+                    <button special="cancel" string="Cancel"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_approval_template_wizard" model="ir.actions.act_window">
+        <field name="name">New from Template</field>
+        <field name="res_model">axs.approval.template.wizard</field>
+        <field name="view_mode">form</field>
+        <field name="target">new</field>
+    </record>
+</odoo>

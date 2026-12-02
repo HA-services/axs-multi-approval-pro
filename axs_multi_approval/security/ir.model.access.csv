@@ -1,0 +1,14 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_approval_type_user,approval type user,model_axs_approval_type,group_approval_user,1,0,0,0
+access_approval_type_manager,approval type manager,model_axs_approval_type,group_approval_manager,1,1,1,1
+access_approval_level_user,approval level user,model_axs_approval_level,group_approval_user,1,0,0,0
+access_approval_level_manager,approval level manager,model_axs_approval_level,group_approval_manager,1,1,1,1
+access_approval_request_user,approval request user,model_axs_approval_request,group_approval_user,1,1,1,1
+access_approval_request_manager,approval request manager,model_axs_approval_request,group_approval_manager,1,1,1,1
+access_approval_line_user,approval line user,model_axs_approval_request_line,group_approval_user,1,0,0,0
+access_approval_line_manager,approval line manager,model_axs_approval_request_line,group_approval_manager,1,1,1,1
+access_approval_delegation_user,approval delegation user,model_axs_approval_delegation,group_approval_user,1,1,1,1
+access_approval_delegation_manager,approval delegation manager,model_axs_approval_delegation,group_approval_manager,1,1,1,1
+access_approval_binding_system,approval binding system,model_axs_approval_binding,base.group_system,1,1,1,1
+access_approval_decision_user,approval decision user,model_axs_approval_refuse_wizard,group_approval_user,1,1,1,1
+access_approval_template_manager,approval template manager,model_axs_approval_template_wizard,group_approval_manager,1,1,1,1
