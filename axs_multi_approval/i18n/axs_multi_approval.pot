@@ -1,0 +1,1936 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* axs_multi_approval
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-01 10:03+0000\n"
+"PO-Revision-Date: 2026-12-01 10:03+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: axs_multi_approval
+#. odoo-python
+#: code:addons/axs_multi_approval/models/approval_type.py:0
+msgid "\"%s\" is not a valid button name."
+msgstr ""
+
+#. module: axs_multi_approval
+#. odoo-python
+#: code:addons/axs_multi_approval/models/approval_type.py:0
+msgid "\"User on the document\" needs an approval type for documents."
+msgstr ""
+
+#. module: axs_multi_approval
+#. odoo-python
+#: code:addons/axs_multi_approval/models/base.py:0
+msgid "%(document)s is approved: %(fields)s can no longer be changed."
+msgstr ""
+
+#. module: axs_multi_approval
+#. odoo-python
+#: code:addons/axs_multi_approval/models/base.py:0
+msgid ""
+"%(document)s is waiting for approval: %(fields)s cannot be changed now."
+msgstr ""
+
+#. module: axs_multi_approval
+#. odoo-python
+#: code:addons/axs_multi_approval/models/approval_type.py:0
+msgid ""
+"%(document)s needs approval (%(type)s) before you can do this. Use Request "
+"Approval, or wait for the approvers."
+msgstr ""
+
+#. module: axs_multi_approval
+#. odoo-python
+#: code:addons/axs_multi_approval/models/approval_request.py:0
+msgid "%(name)s has been refused: %(reason)s"
+msgstr ""
+
+#. module: axs_multi_approval
+#. odoo-python
+#: code:addons/axs_multi_approval/models/approval_request.py:0
+msgid "%(name)s is waiting for your approval (%(level)s)."
+msgstr ""
+
+#. module: axs_multi_approval
+#. odoo-python
+#: code:addons/axs_multi_approval/models/approval_request.py:0
+msgid "%(user)s asks for your approval: %(title)s"
+msgstr ""
+
+#. module: axs_multi_approval
+#. odoo-python
+#: code:addons/axs_multi_approval/wizard/approval_wizards.py:0
+msgid "%s approval"
+msgstr ""
+
+#. module: axs_multi_approval
+#. odoo-python
+#: code:addons/axs_multi_approval/models/approval_request.py:0
+msgid "%s does not need approval."
+msgstr ""
+
+#. module: axs_multi_approval
+#. odoo-python
+#: code:addons/axs_multi_approval/models/approval_request.py:0
+msgid "%s has been approved."
+msgstr ""
+
+#. module: axs_multi_approval
+#. odoo-python
+#: code:addons/axs_multi_approval/models/approval_request.py:0
+msgid "%s is not waiting for approval."
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.actions.report,print_report_name:axs_multi_approval.action_report_approval_request
+msgid "'Approval - %s' % object.name.replace('/', '-')"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval.view_approval_type_kanban
+msgid "<i class=\"fa fa-file-text-o me-1\" title=\"Documents\"/>"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval.view_approval_type_kanban
+msgid ""
+"<i class=\"fa fa-pencil-square-o me-1\" title=\"Requests\"/>Stand-alone "
+"requests"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval.view_approval_request_form
+msgid "<span class=\"o_stat_text\">Document</span>"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval.view_approval_request_form
+msgid "<span>to</span>"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval.report_approval_request
+msgid "<strong>Reason of the refusal: </strong>"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields.selection,name:axs_multi_approval.selection__axs_approval_level__rule__min
+#: model:ir.model.fields.selection,name:axs_multi_approval.selection__axs_approval_request_line__rule__min
+msgid "A minimum number"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_request__message_needaction
+msgid "Action Needed"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_delegation__active
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_type__active
+msgid "Active"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_request__activity_ids
+msgid "Activities"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_type__notify_activity
+msgid "Activities for Approvers"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_request_line__activity_id
+msgid "Activity"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_request__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_request__activity_plans_ids
+msgid "Activity Plans"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_request__activity_state
+msgid "Activity State"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_request__activity_type_icon
+msgid "Activity Type Icon"
+msgstr ""
+
+#. module: axs_multi_approval
+#. odoo-python
+#: code:addons/axs_multi_approval/models/approval_type.py:0
+msgid "Add at least one approval level to \"%s\"."
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:res.groups,name:axs_multi_approval.group_approval_manager
+msgid "Administrator"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.actions.act_window,name:axs_multi_approval.action_approval_request_all
+#: model:ir.ui.menu,name:axs_multi_approval.menu_approval_all
+msgid "All Requests"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields.selection,name:axs_multi_approval.selection__axs_approval_level__rule__all
+#: model:ir.model.fields.selection,name:axs_multi_approval.selection__axs_approval_request_line__rule__all
+msgid "All of them"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_type__allowed_methods
+msgid "Always Allowed Buttons"
+msgstr ""
+
+#. module: axs_multi_approval
+#. odoo-python
+#: code:addons/axs_multi_approval/models/approval_request.py:0
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_request__amount
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_type__amount_mode
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval.report_approval_request
+msgid "Amount"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_type__amount_field_id
+msgid "Amount Field"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_request__amount_mode
+msgid "Amount Rule"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,help:axs_multi_approval.field_axs_approval_type__amount_field_id
+msgid "Amount used for the thresholds of the levels and shown on requests."
+msgstr ""
+
+#. module: axs_multi_approval
+#. odoo-python
+#: code:addons/axs_multi_approval/models/approval_request.py:0
+msgid "Amounts and quantities cannot be negative."
+msgstr ""
+
+#. module: axs_multi_approval
+#: model_terms:ir.actions.act_window,help:axs_multi_approval.action_approval_dashboard
+msgid ""
+"An administrator creates approval types in Approvals &gt; Configuration, or "
+"from a template."
+msgstr ""
+
+#. module: axs_multi_approval
+#. odoo-python
+#: code:addons/axs_multi_approval/models/approval_request.py:0
+msgid "An approval request already exists for %s."
+msgstr ""
+
+#. module: axs_multi_approval
+#. odoo-python
+#: code:addons/axs_multi_approval/models/approval_delegation.py:0
+msgid "An approver cannot delegate to themselves."
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_request_line__date
+msgid "Answered On"
+msgstr ""
+
+#. module: axs_multi_approval
+#. odoo-python
+#: code:addons/axs_multi_approval/wizard/approval_wizards.py:0
+msgid "Approval"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model,name:axs_multi_approval.model_axs_approval_binding
+msgid "Approval Bar of a Model"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model,name:axs_multi_approval.model_axs_approval_delegation
+msgid "Approval Delegation"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model,name:axs_multi_approval.model_axs_approval_level
+msgid "Approval Level"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_type__level_ids
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval.view_approval_type_form
+msgid "Approval Levels"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_template_wizard__min_amount
+msgid "Approval Needed From"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model,name:axs_multi_approval.model_axs_approval_request
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval.view_approval_request_form
+msgid "Approval Request"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval.view_approval_request_list
+msgid "Approval Requests"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.actions.report,name:axs_multi_approval.action_report_approval_request
+msgid "Approval Summary"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model,name:axs_multi_approval.model_axs_approval_type
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_request__type_id
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval.report_approval_request
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval.view_approval_request_search
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval.view_approval_type_form
+msgid "Approval Type"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_template_wizard__name
+msgid "Approval Type Name"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.actions.act_window,name:axs_multi_approval.action_approval_type
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_delegation__type_ids
+#: model:ir.ui.menu,name:axs_multi_approval.menu_approval_type
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval.view_approval_type_list
+msgid "Approval Types"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model,name:axs_multi_approval.model_axs_approval_request_line
+msgid "Approval of a Request"
+msgstr ""
+
+#. module: axs_multi_approval
+#. odoo-python
+#: code:addons/axs_multi_approval/models/approval_request.py:0
+msgid "Approval requested: %s"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.module.module,description:base.module_axs_multi_approval
+msgid ""
+"Approval workflows with levels, approvers by user, group, manager, coach, "
+"department manager or document field, amount thresholds, document locking, "
+"delegation, reminders and reports."
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.actions.act_window,name:axs_multi_approval.action_approval_dashboard
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_request__line_ids
+#: model:ir.module.category,name:axs_multi_approval.module_category_axs_approvals
+#: model:ir.ui.menu,name:axs_multi_approval.menu_approval_root
+#: model:res.groups.privilege,name:axs_multi_approval.res_groups_privilege_axs_approvals
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval.report_approval_request
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval.view_approval_request_form
+msgid "Approvals"
+msgstr ""
+
+#. module: axs_multi_approval
+#. odoo-python
+#: code:addons/axs_multi_approval/models/approval_type.py:0
+msgid "Approvals cannot be applied to %s."
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.actions.server,name:axs_multi_approval.cron_approval_reminder_ir_actions_server
+msgid "Approvals: remind approvers"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields.selection,name:axs_multi_approval.selection__axs_approval_refuse_wizard__decision__approve
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval.view_approval_approve_wizard
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval.view_approval_request_form
+msgid "Approve"
+msgstr ""
+
+#. module: axs_multi_approval
+#. odoo-python
+#: code:addons/axs_multi_approval/models/approval_request.py:0
+msgid "Approve %s"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model,name:axs_multi_approval.model_axs_approval_refuse_wizard
+msgid "Approve or Refuse a Request"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval.view_approval_request_form
+msgid "Approve with Comment"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields.selection,name:axs_multi_approval.selection__axs_approval_request__state__approved
+#: model:ir.model.fields.selection,name:axs_multi_approval.selection__axs_approval_request_line__state__approved
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval.view_approval_request_form
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval.view_approval_request_search
+msgid "Approved"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_type__approved_count
+msgid "Approved Count"
+msgstr ""
+
+#. module: axs_multi_approval
+#. odoo-python
+#: code:addons/axs_multi_approval/models/approval_request.py:0
+msgid "Approved by %(user)s (%(level)s).%(comment)s"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_delegation__user_id
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_request_line__user_id
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval.report_approval_request
+msgid "Approver"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_level__approver_kind
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval.view_approval_type_form
+msgid "Approvers"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,help:axs_multi_approval.field_axs_approval_type__reminder_days
+msgid ""
+"Approvers who have not answered after this many days get a reminder. 0 "
+"disables reminders."
+msgstr ""
+
+#. module: axs_multi_approval
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval.view_approval_type_form
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval.view_approval_type_search
+msgid "Archived"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,help:axs_multi_approval.field_axs_approval_type__fallback_user_id
+msgid ""
+"Asked when no approver is found for a level, for example an employee without"
+" a manager."
+msgstr ""
+
+#. module: axs_multi_approval
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval.view_approval_request_form
+msgid ""
+"Attach the supporting documents (paper clip in the chatter) before "
+"submitting."
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_request__message_attachment_count
+msgid "Attachment Count"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval.view_approval_request_form
+msgid "Back to Draft"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model,name:axs_multi_approval.model_base
+msgid "Base"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_type__approved_method
+msgid "Button on Approval"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_type__refused_method
+msgid "Button on Refusal"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,help:axs_multi_approval.field_axs_approval_binding__header_methods
+msgid "Buttons of the document headers, refused while the document is locked."
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_request__can_review
+msgid "Can Review"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval.view_approval_approve_wizard
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval.view_approval_refuse_wizard
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval.view_approval_template_wizard
+msgid "Cancel"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval.view_approval_request_form
+msgid "Cancel Request"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval.view_approval_request_form
+msgid "Cancel this approval request?"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields.selection,name:axs_multi_approval.selection__axs_approval_request__state__cancel
+msgid "Cancelled"
+msgstr ""
+
+#. module: axs_multi_approval
+#. odoo-python
+#: code:addons/axs_multi_approval/models/approval_request.py:0
+msgid "Cancelled by %s."
+msgstr ""
+
+#. module: axs_multi_approval
+#: model_terms:ir.actions.act_window,help:axs_multi_approval.action_approval_type
+msgid ""
+"Choose a document model such as purchase orders, or stand-alone requests, then add the levels and approvers.\n"
+"                You can also start from a template."
+msgstr ""
+
+#. module: axs_multi_approval
+#. odoo-python
+#: code:addons/axs_multi_approval/wizard/approval_wizards.py:0
+msgid "Choose the approvers."
+msgstr ""
+
+#. module: axs_multi_approval
+#. odoo-python
+#: code:addons/axs_multi_approval/models/approval_type.py:0
+msgid "Choose the document field of the level \"%s\"."
+msgstr ""
+
+#. module: axs_multi_approval
+#. odoo-python
+#: code:addons/axs_multi_approval/models/approval_type.py:0
+msgid "Choose the document model of the approval type \"%s\"."
+msgstr ""
+
+#. module: axs_multi_approval
+#. odoo-python
+#: code:addons/axs_multi_approval/models/approval_type.py:0
+msgid "Choose the group of the level \"%s\"."
+msgstr ""
+
+#. module: axs_multi_approval
+#. odoo-python
+#: code:addons/axs_multi_approval/models/approval_type.py:0
+msgid "Choose the users of the level \"%s\"."
+msgstr ""
+
+#. module: axs_multi_approval
+#. odoo-python
+#: code:addons/axs_multi_approval/wizard/approval_wizards.py:0
+msgid "Choose the users of the second level."
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_type__color
+msgid "Color"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_refuse_wizard__reason
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_request_line__comment
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval.report_approval_request
+msgid "Comment"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval.view_approval_approve_wizard
+msgid "Comment for the requester (optional)"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_request__company_id
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_request_line__company_id
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_type__company_id
+msgid "Company"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_type__domain
+msgid "Conditions"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.ui.menu,name:axs_multi_approval.menu_approval_config
+msgid "Configuration"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:res.groups,comment:axs_multi_approval.group_approval_manager
+msgid "Configures approval types and sees every request."
+msgstr ""
+
+#. module: axs_multi_approval
+#. odoo-python
+#: code:addons/axs_multi_approval/models/approval_request.py:0
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_request__partner_id
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_type__partner_mode
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval.report_approval_request
+msgid "Contact"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_request__partner_mode
+msgid "Contact Rule"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval.view_approval_template_wizard
+msgid "Create Approval Type"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model_terms:ir.actions.act_window,help:axs_multi_approval.action_approval_request_mine
+msgid ""
+"Create a request from the dashboard, or press Request Approval on a document"
+" that needs it."
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model,name:axs_multi_approval.model_axs_approval_template_wizard
+msgid "Create an Approval Type from a Template"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model_terms:ir.actions.act_window,help:axs_multi_approval.action_approval_type
+msgid "Create your first approval type"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_binding__create_uid
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_delegation__create_uid
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_level__create_uid
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_refuse_wizard__create_uid
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_request__create_uid
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_request_line__create_uid
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_template_wizard__create_uid
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_type__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_binding__create_date
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_delegation__create_date
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_level__create_date
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_refuse_wizard__create_date
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_request__create_date
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_request_line__create_date
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_template_wizard__create_date
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_type__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:res.groups,comment:axs_multi_approval.group_approval_user
+msgid "Creates approval requests and approves the requests assigned to them."
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_request__currency_id
+msgid "Currency"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval.view_approval_delegation_search
+msgid "Current"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_request__level_name
+msgid "Current Level"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_request__level_sequence
+msgid "Current Level Order"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.ui.menu,name:axs_multi_approval.menu_approval_dashboard
+msgid "Dashboard"
+msgstr ""
+
+#. module: axs_multi_approval
+#. odoo-python
+#: code:addons/axs_multi_approval/models/approval_request.py:0
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_request__date
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_type__date_mode
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval.report_approval_request
+msgid "Date"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_request__date_mode
+msgid "Date Rule"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_request__date_done
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval.report_approval_request
+msgid "Decided On"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_refuse_wizard__decision
+msgid "Decision"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_delegation__delegate_id
+msgid "Delegate To"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.actions.act_window,name:axs_multi_approval.action_approval_delegation
+#: model:ir.ui.menu,name:axs_multi_approval.menu_approval_delegation
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval.view_approval_delegation_list
+msgid "Delegations"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_request__description
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_type__description
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval.view_approval_request_form
+msgid "Description"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval.view_approval_request_form
+msgid "Details for the approvers"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_binding__display_name
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_delegation__display_name
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_level__display_name
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_refuse_wizard__display_name
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_request__display_name
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_request_line__display_name
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_template_wizard__display_name
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_type__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_request__document_name
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval.report_approval_request
+msgid "Document"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_level__record_field_id
+msgid "Document Field"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_request__res_id
+msgid "Document ID"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_request__res_model
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_type__model_id
+msgid "Document Model"
+msgstr ""
+
+#. module: axs_multi_approval
+#. odoo-python
+#: code:addons/axs_multi_approval/models/approval_request.py:0
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_type__attachment_mode
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval.view_approval_type_kanban
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval.view_approval_type_search
+msgid "Documents"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_request__attachment_mode
+msgid "Documents Rule"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields.selection,name:axs_multi_approval.selection__axs_approval_type__target__document
+msgid "Documents of a model"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,help:axs_multi_approval.field_axs_approval_type__domain
+msgid "Documents that match these conditions need approval."
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,help:axs_multi_approval.field_axs_approval_template_wizard__min_amount
+msgid ""
+"Documents with an amount from this value need approval. 0: all of them."
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields.selection,name:axs_multi_approval.selection__axs_approval_request__state__draft
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval.view_approval_request_search
+msgid "Draft"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_type__notify_mail
+msgid "E-mail Notifications"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval.view_approval_type_form
+msgid "Explain when this approval is needed (shown to requesters)."
+msgstr ""
+
+#. module: axs_multi_approval
+#. odoo-python
+#: code:addons/axs_multi_approval/models/approval_request.py:0
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_request__reference
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval.report_approval_request
+msgid "External Reference"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_request__reference_mode
+msgid "External Reference Rule"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_type__fallback_user_id
+msgid "Fallback Approver"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_binding__field_id
+msgid "Field"
+msgstr ""
+
+#. module: axs_multi_approval
+#. odoo-python
+#: code:addons/axs_multi_approval/models/approval_request.py:0
+msgid "Fill in before submitting: %s."
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_template_wizard__approver_kind
+msgid "First Level Approvers"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_request__message_follower_ids
+msgid "Followers"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_request__message_partner_ids
+msgid "Followers (Partners)"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,help:axs_multi_approval.field_axs_approval_level__record_field_id
+msgid "For example the purchase representative of a purchase order."
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_delegation__date_from
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_request__date_from
+msgid "From"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_level__min_amount
+msgid "From Amount"
+msgstr ""
+
+#. module: axs_multi_approval
+#. odoo-python
+#: code:addons/axs_multi_approval/models/approval_request.py:0
+msgid "Give the reason of the refusal."
+msgstr ""
+
+#. module: axs_multi_approval
+#: model_terms:ir.actions.act_window,help:axs_multi_approval.action_approval_delegation
+msgid "Going on leave? Delegate your approvals to a colleague for a period."
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_level__group_id
+msgid "Group"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_template_wizard__has_amount
+msgid "Has Amount"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_request__has_message
+msgid "Has Message"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_binding__header_methods
+msgid "Header Methods"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_binding__id
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_delegation__id
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_level__id
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_refuse_wizard__id
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_request__id
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_request_line__id
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_template_wizard__id
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_type__id
+msgid "ID"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_request__activity_exception_icon
+msgid "Icon"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,help:axs_multi_approval.field_axs_approval_request__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,help:axs_multi_approval.field_axs_approval_request__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,help:axs_multi_approval.field_axs_approval_request__message_has_error
+#: model:ir.model.fields,help:axs_multi_approval.field_axs_approval_request__message_has_sms_error
+msgid "If checked, some messages have a delivery error."
+msgstr ""
+
+#. module: axs_multi_approval
+#. odoo-python
+#: code:addons/axs_multi_approval/models/approval_request.py:0
+msgid "Invalid call."
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_request__message_is_follower
+msgid "Is Follower"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_request__is_requester
+msgid "Is Requester"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_binding__write_uid
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_delegation__write_uid
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_level__write_uid
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_refuse_wizard__write_uid
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_request__write_uid
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_request_line__write_uid
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_template_wizard__write_uid
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_type__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_binding__write_date
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_delegation__write_date
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_level__write_date
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_refuse_wizard__write_date
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_request__write_date
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_request_line__write_date
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_template_wizard__write_date
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_type__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,help:axs_multi_approval.field_axs_approval_delegation__type_ids
+msgid "Leave empty to delegate every approval type."
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,help:axs_multi_approval.field_axs_approval_type__company_id
+msgid "Leave empty to use this approval type in every company."
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_request_line__level_name
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval.report_approval_request
+msgid "Level"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_request_line__level_sequence
+msgid "Level Order"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_request_line__level_id
+msgid "Level Setting"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval.view_approval_type_form
+msgid ""
+"Levels are asked in order. Levels with the same order are asked together. A level with an\n"
+"                                amount applies only from that amount."
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_type__lock_actions
+msgid "Lock Document Actions"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_template_wizard__lock_fields
+msgid "Lock Lines and Partner"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_type__readonly_field_ids
+msgid "Locked After Approval"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval.view_approval_type_form
+msgid "Locked Fields"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_type__constraint_field_ids
+msgid "Locked While Pending"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval.view_approval_type_form
+msgid "Locks and Actions"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields.selection,name:axs_multi_approval.selection__axs_approval_template_wizard__approver_kind__group
+msgid "Managers of the app"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,help:axs_multi_approval.field_axs_approval_request__activity_type_icon
+msgid "Material Symbols icon e.g. checklist"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields.selection,name:axs_multi_approval.selection__axs_approval_level__approver_kind__group
+msgid "Members of a group"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_request__message_has_error
+msgid "Message Delivery error"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_request__message_ids
+msgid "Messages"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_request_line__min_count
+msgid "Min Count"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_level__min_count
+msgid "Minimum Approvals"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_binding__model_name
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_type__model_name
+msgid "Model Name"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.module.module,shortdesc:base.module_axs_multi_approval
+msgid "Multi-Level Approvals Pro | Approval Workflows for Any Document"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.module.module,summary:base.module_axs_multi_approval
+msgid ""
+"Multi-level approvals for purchase orders, sales, invoices, payments, "
+"transfers and any other document, plus stand-alone approval requests, with "
+"locking, delegation and reminders."
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_request__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval.view_approval_delegation_search
+msgid "My Delegations"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_type__my_pending_count
+msgid "My Pending Count"
+msgstr ""
+
+#. module: axs_multi_approval
+#. odoo-python
+#: code:addons/axs_multi_approval/models/approval_type.py:0
+#: model:ir.actions.act_window,name:axs_multi_approval.action_approval_request_mine
+#: model:ir.ui.menu,name:axs_multi_approval.menu_approval_mine
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval.view_approval_request_search
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval.view_approval_type_kanban
+msgid "My Requests"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_level__name
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_type__name
+msgid "Name"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval.view_approval_template_wizard
+msgid "New Approval Type from a Template"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval.view_approval_type_kanban
+msgid "New Request"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.actions.act_window,name:axs_multi_approval.action_approval_template_wizard
+#: model:ir.ui.menu,name:axs_multi_approval.menu_approval_template
+msgid "New from Template"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_request__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_request__activity_summary
+msgid "Next Activity Summary"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_request__activity_type_id
+msgid "Next Activity Type"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:res.groups.privilege,placeholder:axs_multi_approval.res_groups_privilege_axs_approvals
+msgid "No"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model_terms:ir.actions.act_window,help:axs_multi_approval.action_approval_dashboard
+msgid "No approval type yet"
+msgstr ""
+
+#. module: axs_multi_approval
+#. odoo-python
+#: code:addons/axs_multi_approval/models/approval_request.py:0
+msgid ""
+"No approver found for the level \"%(level)s\" of %(request)s. Set the "
+"approvers of the level or a fallback approver on the approval type."
+msgstr ""
+
+#. module: axs_multi_approval
+#: model_terms:ir.actions.act_window,help:axs_multi_approval.action_approval_delegation
+msgid "No delegation"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model_terms:ir.actions.act_window,help:axs_multi_approval.action_approval_request_all
+#: model_terms:ir.actions.act_window,help:axs_multi_approval.action_approval_request_mine
+msgid "No request yet"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields.selection,name:axs_multi_approval.selection__axs_approval_type__amount_mode__none
+#: model:ir.model.fields.selection,name:axs_multi_approval.selection__axs_approval_type__attachment_mode__none
+#: model:ir.model.fields.selection,name:axs_multi_approval.selection__axs_approval_type__date_mode__none
+#: model:ir.model.fields.selection,name:axs_multi_approval.selection__axs_approval_type__partner_mode__none
+#: model:ir.model.fields.selection,name:axs_multi_approval.selection__axs_approval_type__period_mode__none
+#: model:ir.model.fields.selection,name:axs_multi_approval.selection__axs_approval_type__quantity_mode__none
+#: model:ir.model.fields.selection,name:axs_multi_approval.selection__axs_approval_type__reference_mode__none
+msgid "None"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields.selection,name:axs_multi_approval.selection__axs_approval_request_line__state__cancel
+msgid "Not Needed"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval.report_approval_request
+msgid "Not submitted yet."
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_delegation__note
+msgid "Note"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model_terms:ir.actions.act_window,help:axs_multi_approval.action_approval_request_review
+msgid "Nothing to review"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval.view_approval_type_form
+msgid "Notifications"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_request__message_needaction_counter
+msgid "Number of Actions"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_request__message_has_error_counter
+msgid "Number of errors"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,help:axs_multi_approval.field_axs_approval_request__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,help:axs_multi_approval.field_axs_approval_request__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval.view_approval_type_form
+msgid "On Approval"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_request_line__delegated_from_id
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval.report_approval_request
+msgid "On Behalf Of"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval.view_approval_type_form
+msgid "On Refusal"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.constraint,message:axs_multi_approval.constraint_axs_approval_binding_model_unique
+msgid "One approval bar per model."
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields.selection,name:axs_multi_approval.selection__axs_approval_level__rule__any
+#: model:ir.model.fields.selection,name:axs_multi_approval.selection__axs_approval_request_line__rule__any
+msgid "One of them"
+msgstr ""
+
+#. module: axs_multi_approval
+#. odoo-python
+#: code:addons/axs_multi_approval/models/approval_request.py:0
+msgid "Only draft or cancelled requests can be deleted."
+msgstr ""
+
+#. module: axs_multi_approval
+#. odoo-python
+#: code:addons/axs_multi_approval/models/approval_request.py:0
+msgid "Only draft or pending requests can be cancelled."
+msgstr ""
+
+#. module: axs_multi_approval
+#. odoo-python
+#: code:addons/axs_multi_approval/models/approval_request.py:0
+msgid "Only draft requests can be changed."
+msgstr ""
+
+#. module: axs_multi_approval
+#. odoo-python
+#: code:addons/axs_multi_approval/models/approval_request.py:0
+msgid "Only draft requests can be submitted."
+msgstr ""
+
+#. module: axs_multi_approval
+#. odoo-python
+#: code:addons/axs_multi_approval/models/approval_request.py:0
+msgid "Only refused or cancelled requests can go back to draft."
+msgstr ""
+
+#. module: axs_multi_approval
+#. odoo-python
+#: code:addons/axs_multi_approval/models/approval_request.py:0
+msgid "Only the requester can reopen %s."
+msgstr ""
+
+#. module: axs_multi_approval
+#. odoo-python
+#: code:addons/axs_multi_approval/models/approval_request.py:0
+msgid "Only the requester can submit this request."
+msgstr ""
+
+#. module: axs_multi_approval
+#. odoo-python
+#: code:addons/axs_multi_approval/models/approval_request.py:0
+msgid "Only the requester or an approval manager can cancel %s."
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields.selection,name:axs_multi_approval.selection__axs_approval_type__amount_mode__optional
+#: model:ir.model.fields.selection,name:axs_multi_approval.selection__axs_approval_type__attachment_mode__optional
+#: model:ir.model.fields.selection,name:axs_multi_approval.selection__axs_approval_type__date_mode__optional
+#: model:ir.model.fields.selection,name:axs_multi_approval.selection__axs_approval_type__partner_mode__optional
+#: model:ir.model.fields.selection,name:axs_multi_approval.selection__axs_approval_type__period_mode__optional
+#: model:ir.model.fields.selection,name:axs_multi_approval.selection__axs_approval_type__quantity_mode__optional
+#: model:ir.model.fields.selection,name:axs_multi_approval.selection__axs_approval_type__reference_mode__optional
+msgid "Optional"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval.view_approval_type_form
+msgid "Order"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval.view_approval_type_list
+msgid "Pending"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_type__pending_count
+msgid "Pending Count"
+msgstr ""
+
+#. module: axs_multi_approval
+#. odoo-python
+#: code:addons/axs_multi_approval/models/approval_request.py:0
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_type__period_mode
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval.report_approval_request
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval.view_approval_request_form
+msgid "Period"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_request__period_mode
+msgid "Period Rule"
+msgstr ""
+
+#. module: axs_multi_approval
+#. odoo-python
+#: code:addons/axs_multi_approval/models/approval_request.py:0
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_request__quantity
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_type__quantity_mode
+msgid "Quantity"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_request__quantity_mode
+msgid "Quantity Rule"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_refuse_wizard__reason_required
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_type__refuse_reason_required
+msgid "Reason Required on Refusal"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_request__name
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_type__reference_mode
+msgid "Reference"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields.selection,name:axs_multi_approval.selection__axs_approval_refuse_wizard__decision__refuse
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval.view_approval_refuse_wizard
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval.view_approval_request_form
+msgid "Refuse"
+msgstr ""
+
+#. module: axs_multi_approval
+#. odoo-python
+#: code:addons/axs_multi_approval/models/approval_request.py:0
+msgid "Refuse %s"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_request__refuse_reason
+msgid "Refuse Reason"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields.selection,name:axs_multi_approval.selection__axs_approval_request__state__refused
+#: model:ir.model.fields.selection,name:axs_multi_approval.selection__axs_approval_request_line__state__refused
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval.view_approval_request_form
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval.view_approval_request_search
+msgid "Refused"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_type__reminder_days
+msgid "Remind After (Days)"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_request_line__reminded_on
+msgid "Reminded On"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.constraint,message:axs_multi_approval.constraint_axs_approval_type_reminder_positive
+msgid "Reminder days cannot be negative."
+msgstr ""
+
+#. module: axs_multi_approval
+#. odoo-python
+#: code:addons/axs_multi_approval/models/approval_request.py:0
+msgid ""
+"Reminder: %(name)s is waiting for the approval of %(user)s since %(date)s."
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_refuse_wizard__request_id
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_request_line__request_id
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval.view_approval_request_search
+msgid "Request"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,help:axs_multi_approval.field_axs_approval_type__quick_request
+msgid ""
+"Request Approval on a document submits the request at once, without opening "
+"the request form."
+msgstr ""
+
+#. module: axs_multi_approval
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval.view_approval_type_form
+msgid "Request Fields"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_request__user_id
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval.report_approval_request
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval.view_approval_request_search
+msgid "Requested By"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_type__requester_can_approve
+msgid "Requester Can Approve"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields.selection,name:axs_multi_approval.selection__axs_approval_level__approver_kind__coach
+msgid "Requester's coach"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields.selection,name:axs_multi_approval.selection__axs_approval_level__approver_kind__department_manager
+msgid "Requester's department manager"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields.selection,name:axs_multi_approval.selection__axs_approval_level__approver_kind__manager
+#: model:ir.model.fields.selection,name:axs_multi_approval.selection__axs_approval_template_wizard__approver_kind__manager
+msgid "Requester's manager"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.ui.menu,name:axs_multi_approval.menu_approval_requests
+msgid "Requests"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model_terms:ir.actions.act_window,help:axs_multi_approval.action_approval_request_review
+msgid "Requests waiting for your approval appear here."
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields.selection,name:axs_multi_approval.selection__axs_approval_type__amount_mode__required
+#: model:ir.model.fields.selection,name:axs_multi_approval.selection__axs_approval_type__attachment_mode__required
+#: model:ir.model.fields.selection,name:axs_multi_approval.selection__axs_approval_type__date_mode__required
+#: model:ir.model.fields.selection,name:axs_multi_approval.selection__axs_approval_type__partner_mode__required
+#: model:ir.model.fields.selection,name:axs_multi_approval.selection__axs_approval_type__period_mode__required
+#: model:ir.model.fields.selection,name:axs_multi_approval.selection__axs_approval_type__quantity_mode__required
+#: model:ir.model.fields.selection,name:axs_multi_approval.selection__axs_approval_type__reference_mode__required
+msgid "Required"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_request__activity_user_id
+msgid "Responsible User"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_request_line__rule
+msgid "Rule"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval.view_approval_type_form
+msgid "Rules and Notifications"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_request__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_template_wizard__second_level
+msgid "Second Level"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_template_wizard__second_min_amount
+msgid "Second Level From"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_template_wizard__second_user_ids
+msgid "Second Level Users"
+msgstr ""
+
+#. module: axs_multi_approval
+#. odoo-python
+#: code:addons/axs_multi_approval/wizard/approval_wizards.py:0
+msgid "Second approval"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_level__sequence
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_type__sequence
+msgid "Sequence"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_type__approved_action_id
+msgid "Server Action on Approval"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_type__refused_action_id
+msgid "Server Action on Refusal"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_binding__action_ids
+msgid "Server Actions"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,help:axs_multi_approval.field_axs_approval_type__description
+msgid "Shown on the dashboard and on new requests."
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields.selection,name:axs_multi_approval.selection__axs_approval_level__approver_kind__users
+#: model:ir.model.fields.selection,name:axs_multi_approval.selection__axs_approval_template_wizard__approver_kind__users
+msgid "Specific users"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval.view_approval_type_search
+msgid "Stand-alone Requests"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields.selection,name:axs_multi_approval.selection__axs_approval_type__target__request
+msgid "Stand-alone requests"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,help:axs_multi_approval.field_axs_approval_request__target
+#: model:ir.model.fields,help:axs_multi_approval.field_axs_approval_type__target
+msgid ""
+"Stand-alone: people create requests from the Approvals app. Documents: "
+"purchase orders, invoices or any other record need approval when they match "
+"the conditions."
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_request__state
+msgid "State"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_request_line__state
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval.report_approval_request
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval.view_approval_request_search
+msgid "Status"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,help:axs_multi_approval.field_axs_approval_request__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_request__title
+msgid "Subject"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval.view_approval_request_form
+msgid "Subject of the request"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval.view_approval_request_form
+msgid "Submit"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_type__quick_request
+msgid "Submit Directly"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_request__date_submitted
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval.report_approval_request
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval.view_approval_request_search
+msgid "Submitted On"
+msgstr ""
+
+#. module: axs_multi_approval
+#. odoo-python
+#: code:addons/axs_multi_approval/models/approval_request.py:0
+msgid "Submitted for approval."
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_request__target
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_type__target
+msgid "Target"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,help:axs_multi_approval.field_axs_approval_type__approved_method
+msgid ""
+"Technical name of a button of the document to run on approval, for example "
+"button_confirm."
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,help:axs_multi_approval.field_axs_approval_type__allowed_methods
+msgid ""
+"Technical names of buttons that stay available, separated by commas, for "
+"example action_rfq_send,print_quotation."
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_template_wizard__preset
+msgid "Template"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval.view_approval_template_wizard
+msgid ""
+"Templates are listed for the apps installed in this database. Everything can be changed afterwards\n"
+"                    on the approval type."
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.constraint,message:axs_multi_approval.constraint_axs_approval_level_min_amount_positive
+msgid "The amount threshold cannot be negative."
+msgstr ""
+
+#. module: axs_multi_approval
+#. odoo-python
+#: code:addons/axs_multi_approval/wizard/approval_wizards.py:0
+msgid "The app of this template is not installed."
+msgstr ""
+
+#. module: axs_multi_approval
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval.view_approval_request_form
+msgid "The approvers are chosen when the request is submitted."
+msgstr ""
+
+#. module: axs_multi_approval
+#. odoo-python
+#: code:addons/axs_multi_approval/models/approval_type.py:0
+msgid "The conditions of \"%(name)s\" are not valid: %(error)s"
+msgstr ""
+
+#. module: axs_multi_approval
+#. odoo-python
+#: code:addons/axs_multi_approval/models/approval_delegation.py:0
+msgid "The delegation ends before it starts."
+msgstr ""
+
+#. module: axs_multi_approval
+#. odoo-python
+#: code:addons/axs_multi_approval/models/approval_request.py:0
+msgid "The document of this request no longer exists."
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,help:axs_multi_approval.field_axs_approval_level__min_amount
+msgid "The level applies only from this amount. 0 applies it always."
+msgstr ""
+
+#. module: axs_multi_approval
+#. odoo-python
+#: code:addons/axs_multi_approval/wizard/approval_wizards.py:0
+msgid "The managers group of this app was not found; choose users instead."
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.constraint,message:axs_multi_approval.constraint_axs_approval_level_min_count_positive
+msgid "The minimum number of approvals must be at least 1."
+msgstr ""
+
+#. module: axs_multi_approval
+#. odoo-python
+#: code:addons/axs_multi_approval/models/approval_request.py:0
+#: code:addons/axs_multi_approval/models/approval_type.py:0
+msgid "The model %(model)s has no button \"%(name)s\"."
+msgstr ""
+
+#. module: axs_multi_approval
+#. odoo-python
+#: code:addons/axs_multi_approval/models/approval_request.py:0
+msgid "The period ends before it starts."
+msgstr ""
+
+#. module: axs_multi_approval
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval.view_approval_refuse_wizard
+msgid "The requester is told about the refusal and its reason."
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,help:axs_multi_approval.field_axs_approval_type__readonly_field_ids
+msgid "These fields cannot be changed once the document is approved."
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,help:axs_multi_approval.field_axs_approval_type__constraint_field_ids
+msgid "These fields cannot be changed while the request waits for approval."
+msgstr ""
+
+#. module: axs_multi_approval
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval.view_approval_request_form
+msgid "This request is waiting for your approval."
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_delegation__date_to
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_request__date_to
+msgid "To"
+msgstr ""
+
+#. module: axs_multi_approval
+#. odoo-python
+#: code:addons/axs_multi_approval/models/approval_type.py:0
+#: model:ir.actions.act_window,name:axs_multi_approval.action_approval_request_review
+#: model:ir.ui.menu,name:axs_multi_approval.menu_approval_review
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval.view_approval_request_search
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval.view_approval_type_kanban
+msgid "To Review"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_type__to_review_count
+msgid "To Review Count"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval.view_approval_request_list
+msgid "Total"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_level__type_id
+msgid "Type"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,help:axs_multi_approval.field_axs_approval_request__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:res.groups,name:axs_multi_approval.group_approval_user
+msgid "User"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields.selection,name:axs_multi_approval.selection__axs_approval_level__approver_kind__record_user
+msgid "User on the document"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_level__user_ids
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_template_wizard__user_ids
+msgid "Users"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_binding__view_ids
+msgid "Views"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields.selection,name:axs_multi_approval.selection__axs_approval_request_line__state__waiting
+msgid "Waiting"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_request__approver_ids
+msgid "Waiting For"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields.selection,name:axs_multi_approval.selection__axs_approval_request__state__pending
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval.view_approval_request_search
+msgid "Waiting for Approval"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,help:axs_multi_approval.field_axs_approval_type__requester_can_approve
+msgid "When off, the requester is never asked to approve their own request."
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,help:axs_multi_approval.field_axs_approval_type__lock_actions
+msgid ""
+"While approval is needed or pending, the buttons of the document are hidden "
+"and refused, except the approval buttons and the allowed actions."
+msgstr ""
+
+#. module: axs_multi_approval
+#: model:ir.model.fields,field_description:axs_multi_approval.field_axs_approval_level__rule
+msgid "Who Must Approve"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval.view_approval_refuse_wizard
+msgid "Why is this request refused?"
+msgstr ""
+
+#. module: axs_multi_approval
+#. odoo-python
+#: code:addons/axs_multi_approval/models/approval_request.py:0
+msgid "You are not an approver of %s at this level."
+msgstr ""
+
+#. module: axs_multi_approval
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval.view_approval_type_kanban
+msgid "approved"
+msgstr ""
+
+#. module: axs_multi_approval
+#. odoo-python
+#: code:addons/axs_multi_approval/models/approval_request.py:0
+msgid "date_mode"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval.view_approval_type_form
+msgid "e.g. Purchase orders above 5,000"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval.view_approval_type_form
+msgid "e.g. action_rfq_send,print_quotation"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval.view_approval_type_form
+msgid "e.g. button_cancel"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval.view_approval_type_form
+msgid "e.g. button_confirm"
+msgstr ""
+
+#. module: axs_multi_approval
+#. odoo-python
+#: code:addons/axs_multi_approval/models/approval_request.py:0
+msgid "partner_mode"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval.view_approval_type_kanban
+msgid "pending,"
+msgstr ""
+
+#. module: axs_multi_approval
+#. odoo-python
+#: code:addons/axs_multi_approval/models/approval_request.py:0
+msgid "period_mode"
+msgstr ""
+
+#. module: axs_multi_approval
+#. odoo-python
+#: code:addons/axs_multi_approval/models/approval_request.py:0
+msgid "quantity_mode"
+msgstr ""
+
+#. module: axs_multi_approval
+#. odoo-python
+#: code:addons/axs_multi_approval/models/approval_request.py:0
+msgid "reference_mode"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval.report_approval_request
+msgid "to"
+msgstr ""
+
+#. module: axs_multi_approval
+#: model_terms:ir.ui.view,arch_db:axs_multi_approval.view_approval_type_kanban
+msgid "to review"
+msgstr ""
+
+#. module: axs_multi_approval
+#. odoo-python
+#: code:addons/axs_multi_approval/models/approval_type.py:0
+msgid "type_id"
+msgstr ""

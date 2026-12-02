@@ -1,0 +1,20 @@
+// While an approval locks a document, only the approval buttons stay in its header (the server refuses the others).
+.o_form_view:has(.o_axs_approval_locked) .o_form_statusbar .o_statusbar_buttons > :not(.o_axs_approval_btn) {
+    display: none !important;
+}
+
+.o_axs_approval_banner {
+    border-radius: 0;
+}
+
+.o_axs_approval_dashboard {
+    .o_axs_approval_card {
+        min-height: 9rem;
+    }
+    .o_axs_approval_card_text {
+        display: -webkit-box;
+        -webkit-line-clamp: 2;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+    }
+}

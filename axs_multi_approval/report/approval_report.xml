@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="action_report_approval_request" model="ir.actions.report">
+        <field name="name">Approval Summary</field>
+        <field name="model">axs.approval.request</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">axs_multi_approval.report_approval_request</field>
+        <field name="print_report_name">'Approval - %s' % object.name.replace('/', '-')</field>
+        <field name="binding_model_id" ref="model_axs_approval_request"/>
+        <field name="binding_type">report</field>
+    </record>
+
+    <template id="report_approval_request">
+        <t t-call="web.html_container">
+            <t t-foreach="docs" t-as="o">
+                <t t-call="web.external_layout">
+                    <div class="page">
+                        <h2>
+                            <span t-field="o.name"/>
+                            <small class="text-muted"> <span t-field="o.state"/></small>
+                        </h2>
+                        <h4 t-field="o.title"/>
+                        <table class="table table-sm table-borderless mt-3">
+                            <tr>
+                                <td class="fw-bold" style="width: 25%">Approval Type</td><td><span t-field="o.type_id"/></td>
+                                <td class="fw-bold" style="width: 20%">Requested By</td><td><span t-field="o.user_id"/></td>
+                            </tr>
+                            <tr>
+                                <td class="fw-bold">Submitted On</td><td><span t-field="o.date_submitted"/></td>
+                                <td class="fw-bold">Decided On</td><td><span t-field="o.date_done"/></td>
+                            </tr>
+                            <tr t-if="o.document_name or o.amount">
+                                <td class="fw-bold">Document</td><td><span t-field="o.document_name"/></td>
+                                <td class="fw-bold">Amount</td>
+                                <td><span t-if="o.amount" t-field="o.amount" t-options="{'widget': 'monetary', 'display_currency': o.currency_id}"/></td>
+                            </tr>
+                            <tr t-if="o.partner_id or o.reference">
+                                <td class="fw-bold">Contact</td><td><span t-field="o.partner_id"/></td>
+                                <td class="fw-bold">External Reference</td><td><span t-field="o.reference"/></td>
+                            </tr>
+                            <tr t-if="o.date or o.date_from">
+                                <td class="fw-bold">Date</td><td><span t-field="o.date"/></td>
+                                <td class="fw-bold">Period</td>
+                                <td><t t-if="o.date_from"><span t-field="o.date_from"/> to <span t-field="o.date_to"/></t></td>
+                            </tr>
+                        </table>
+                        <div t-if="o.description" class="mb-3" t-field="o.description"/>
+                        <h5 class="mt-4">Approvals</h5>
+                        <table class="table table-sm">
+                            <thead>
+                                <tr>
+                                    <th>Level</th>
+                                    <th>Approver</th>
+                                    <th>On Behalf Of</th>
+                                    <th>Status</th>
+                                    <th>Date</th>
+                                    <th>Comment</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr t-foreach="o.line_ids" t-as="line">
+                                    <td t-out="line.level_name"/>
+                                    <td><span t-field="line.user_id"/></td>
+                                    <td><span t-field="line.delegated_from_id"/></td>
+                                    <td><span t-field="line.state"/></td>
+                                    <td><span t-field="line.date"/></td>
+                                    <td t-out="line.comment or ''"/>
+                                </tr>
+                                <tr t-if="not o.line_ids">
+                                    <td colspan="6" class="text-muted">Not submitted yet.</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                        <p t-if="o.refuse_reason"><strong>Reason of the refusal: </strong><span t-field="o.refuse_reason"/></p>
+                    </div>
+                </t>
+            </t>
+        </t>
+    </template>
+</odoo>

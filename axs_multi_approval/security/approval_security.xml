@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="module_category_axs_approvals" model="ir.module.category">
+        <field name="name">Approvals</field>
+        <field name="sequence">40</field>
+    </record>
+
+    <record id="res_groups_privilege_axs_approvals" model="res.groups.privilege">
+        <field name="name">Approvals</field>
+        <field name="sequence">40</field>
+        <field name="category_id" ref="module_category_axs_approvals"/>
+    </record>
+
+    <record id="group_approval_user" model="res.groups">
+        <field name="name">User</field>
+        <field name="privilege_id" ref="res_groups_privilege_axs_approvals"/>
+        <field name="comment">Creates approval requests and approves the requests assigned to them.</field>
+    </record>
+
+    <record id="group_approval_manager" model="res.groups">
+        <field name="name">Administrator</field>
+        <field name="privilege_id" ref="res_groups_privilege_axs_approvals"/>
+        <field name="implied_ids" eval="[(4, ref('group_approval_user'))]"/>
+        <field name="user_ids" eval="[(4, ref('base.user_root')), (4, ref('base.user_admin'))]"/>
+        <field name="comment">Configures approval types and sees every request.</field>
+    </record>
+
+    <record id="base.group_user" model="res.groups">
+        <field name="implied_ids" eval="[(4, ref('axs_multi_approval.group_approval_user'))]"/>
+    </record>
+</odoo>

@@ -1,0 +1,16 @@
+id,name,model_id,group_id/id,operation,domain
+access_approval_type_user,approval type user,axs.approval.type,group_approval_user,r,
+access_approval_type_manager,approval type manager,axs.approval.type,group_approval_manager,crud,
+access_approval_level_user,approval level user,axs.approval.level,group_approval_user,r,
+access_approval_level_manager,approval level manager,axs.approval.level,group_approval_manager,crud,
+access_approval_request_user,approval request user,axs.approval.request,group_approval_user,crud,"['|', ('user_id', '=', user.id), ('line_ids.user_id', '=', user.id)]"
+access_approval_request_manager,approval request manager,axs.approval.request,group_approval_manager,crud,
+access_approval_line_user,approval line user,axs.approval.request.line,group_approval_user,r,"['|', ('request_id.user_id', '=', user.id), ('request_id.line_ids.user_id', '=', user.id)]"
+access_approval_line_manager,approval line manager,axs.approval.request.line,group_approval_manager,crud,
+access_approval_delegation_user,approval delegation user,axs.approval.delegation,group_approval_user,crud,"['|', ('user_id', '=', user.id), ('delegate_id', '=', user.id)]"
+access_approval_delegation_manager,approval delegation manager,axs.approval.delegation,group_approval_manager,crud,
+access_approval_binding_system,approval binding system,axs.approval.binding,base.group_system,crud,
+access_approval_decision_user,approval decision user,axs.approval.refuse.wizard,group_approval_user,crud,
+access_approval_template_manager,approval template manager,axs.approval.template.wizard,group_approval_manager,crud,
+rule_approval_type_company,Approval types: allowed companies,axs.approval.type,,crud,"['|', ('company_id', '=', False), ('company_id', 'in', company_ids)]"
+rule_approval_request_company,Approval requests: allowed companies,axs.approval.request,,crud,"[('company_id', 'in', company_ids)]"
